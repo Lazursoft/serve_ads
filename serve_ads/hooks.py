@@ -5,6 +5,11 @@ app_description = "Serves static ads chosen by admin no tracking"
 app_email = "ryan@lazursoft.com"
 app_license = "mit"
 
+update_website_context = [
+        "serve_ads.sponsor.update_website_context"
+]
+
+
 # Apps
 # ------------------
 
